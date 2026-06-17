@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <link rel="canonical" href="https://nuramirahamzan95.github.io/beaconxweb/" />
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us &#8211; BeaconX Solutions</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-[#00AADB]/20">
+  
+  <div id="navbar-container"></div>
+
+  <main class="pt-0 lg:pt-24 overflow-hidden">
+    
+    <section class="max-w-7xl mx-auto px-6 py-24 relative">
+      <div class="absolute right-0 top-1/4 w-96 h-96 bg-[#00AADB]/5 rounded-full blur-3xl -z-10 pointer-events-none"></div>
+
+      <div class="w-full grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+        
+        <div class="lg:col-span-5 space-y-6 reveal-on-scroll">
+          <span class="inline-flex items-center gap-1.5 bg-[#00AADB]/10 text-[#00AADB] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border border-[#00AADB]/20">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#00AADB] animate-pulse"></span>
+            Get In Touch
+          </span>
+          <h1 class="text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+            Let’s Discuss Your <br><span class="text-[#00AADB]">E-Invoicing Framework</span>
+          </h1>
+          <p class="text-slate-500 text-sm leading-relaxed max-w-sm">
+            Whether you need advice on MyInvois API integration or want to establish a Peppol Access Point link, our technical team is ready to assist.
+          </p>
+
+          <div class="pt-6 space-y-4 border-t border-slate-100 text-sm">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-xl bg-slate-50 flex items-center justify-center text-base">✉️</span>
+              <div>
+                <p class="text-[10px] uppercase font-bold tracking-wider text-slate-400">Direct Email</p>
+                <a href="mailto:info@beaconx.com.my" class="font-bold text-slate-800 hover:text-[#00AADB] transition">info@beaconx.com.my</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-xl bg-slate-50 flex items-center justify-center text-base">📞</span>
+              <div>
+                <p class="text-[10px] uppercase font-bold tracking-wider text-slate-400">Response Speed</p>
+                <p class="font-semibold text-slate-600">Share your number for an immediate callback.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-slate-50 border border-slate-200/60 rounded-3xl p-8 shadow-sm reveal-on-scroll" style="transition-delay: 100ms;">
+          <form class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Company Name</label>
+                <input type="text" placeholder="e.g., Company Sdn Bhd" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#00AADB] transition" required />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Contact Number</label>
+                <input type="tel" placeholder="e.g., +6012..." class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#00AADB] transition" required />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Email Address</label>
+              <input type="email" placeholder="name@company.com" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#00AADB] transition" required />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Inquiry / Current ERP System</label>
+              <textarea rows="4" placeholder="Tell us about your current accounting software stack or requirements..." class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#00AADB] transition" required></textarea>
+            </div>
+            <button type="submit" class="w-full bg-[#00AADB] hover:bg-[#00AADB]/90 text-white font-bold text-sm py-4 rounded-xl shadow-lg shadow-[#00AADB]/20 transition duration-200">
+              Submit Consultation Request
+            </button>
+          </form>
+        </div>
+        
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+  
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      fetch('navbar.html').then(r => r.text()).then(data => {
+        document.getElementById('navbar-container').innerHTML = data;
+        const currentPath = window.location.pathname.split('/').pop() || 'contact.html';
+        document.querySelectorAll('#navbar-container a').forEach(link => {
+          if (link.getAttribute('href') === currentPath) link.classList.add('text-[#00AADB]');
+        });
+        initBurgerMenu();
+      });
+      fetch('footer.html').then(r => r.text()).then(data => document.getElementById('footer-container').innerHTML = data);
+
+      function initBurgerMenu() {
+        const burgerBtn = document.getElementById('burger-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (burgerBtn && mobileMenu) {
+          burgerBtn.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+            const spans = burgerBtn.querySelectorAll('span');
+            spans[0].classList.toggle('rotate-45'); spans[0].classList.toggle('translate-y-[9px]');
+            spans[1].classList.toggle('opacity-0');
+            spans[2].classList.toggle('-rotate-45'); spans[2].classList.toggle('-translate-y-[9px]');
+          });
+        }
+      }
+
+      const revealElements = document.querySelectorAll(".reveal-on-scroll");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => { 
+          if (entry.isIntersecting) { entry.target.classList.add("active"); observer.unobserve(entry.target); } 
+        });
+      }, { threshold: 0.15 });
+      revealElements.forEach(element => observer.observe(element));
+    });
+  </script>
+</body>
+</html>
