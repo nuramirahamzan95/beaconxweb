@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Animasi Premium Scroll Reveal Hooks */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.reveal-on-scroll.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-on-scroll { opacity: 1; transform: none; transition: none; }
+}
+
+/* Butang pilihan servis (hero) dan turnover */
+.pick { background: #fff; border-color: #e2e8f0; transition: border-color .2s, box-shadow .2s, transform .2s; }
+.pick:hover { border-color: #00AADB; }
+.pick[aria-expanded="true"] { border-color: #00AADB; box-shadow: 0 10px 28px -10px rgb(0 170 219 / .45); }
+.pick[aria-expanded="true"] .chev { color: #017ca3; }
+.band { background: #fff; color: #0f172a; }
+.band:hover { border-color: #0b1329; }
+.band[aria-expanded="true"] { background: #0b1329; border-color: #0b1329; color: #fff; }
+.pick:focus-visible, .band:focus-visible { outline: 3px solid #0093c4; outline-offset: 2px; }
+@media (min-width: 1024px) { .pick[aria-expanded="true"] { transform: translateX(10px); } }
+@media (max-width: 1023px) { .pick[aria-expanded="true"] .chev { transform: rotate(90deg); } }
+
+/* Latar */
+.hero-bg { background: radial-gradient(50rem 34rem at 85% 10%, #cdeefa 0%, transparent 70%), radial-gradient(40rem 30rem at 0% 90%, #e3e8fb 0%, transparent 70%), #f8fcfe; }
+.dark-bg { background: radial-gradient(44rem 26rem at 80% 0%, #0d527f 0%, transparent 70%), #0b1329; }
+.cta-bg { background: linear-gradient(110deg, #0b1329 10%, #26357c 55%, #0c6aa8 100%); }
+.panel { background: #0b1329; }
+.stage { background: radial-gradient(26rem 16rem at 50% 40%, #0c6aa8 0%, transparent 75%), radial-gradient(#2b4a78 1px, transparent 1.5px) 0 0 / 22px 22px, #0e1a38; }
+.receipt { clip-path: polygon(0 0,100% 0,100% 94%,90% 100%,80% 94%,70% 100%,60% 94%,50% 100%,40% 94%,30% 100%,20% 94%,10% 100%,0 94%); padding-bottom: 1.75rem; }
+
+/* Visual servis: main sekali setiap kali panel dibuka */
+.mock { animation: mock-in .5s ease-out var(--d, 0ms) backwards; }
+@keyframes mock-in { from { opacity: 0; transform: translateY(14px); } }
+.flow { stroke-dasharray: 8 8; animation: flow 1s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -16; } }
+
+/* Logo client bergerak; berhenti bila hover */
+.marquee { overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.marquee-track { display: flex; width: max-content; animation: marquee 50s linear infinite; }
+.marquee-rev .marquee-track { animation-direction: reverse; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-set { display: flex; flex-shrink: 0; align-items: center; gap: 4.5rem; padding-right: 4.5rem; }
+.marquee-set img { width: auto; max-width: 11rem; height: 3.5rem; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* Garisan sambung 3 langkah */
+@media (min-width: 1024px) { .steps::before { content: ""; position: absolute; left: 4rem; right: 4rem; top: 50%; height: 3px; background: linear-gradient(90deg, #00AADB, #f1e902); } .steps > li { background: #15203f; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .mock, .flow, .marquee-track { animation: none; }
+  .marquee-track { width: auto; }
+  .marquee-set { flex-wrap: wrap; justify-content: center; gap: 2.5rem; padding: 0 1.5rem; }
+  .marquee-set[aria-hidden] { display: none; }
+}

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <link rel="canonical" href="https://nuramirahamzan95.github.io/beaconxweb/" />
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BeaconX connects your ERP, POS or accounting system to LHDN MyInvois and Peppol. Send, receive and manage e-invoices in Malaysia.">
+  <title>Malaysia e-Invoicing Solution &#8211; BeaconX</title>
+  
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicons/favicon-32x32.png">
+  <link rel="shortcut icon" href="./favicons/favicon.ico" type="image/x-icon">
+  
+  
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-[#00AADB]/20">
+  
+  <div id="navbar-container"></div>
+  
+  <main class="pt-0 lg:pt-24 overflow-hidden">
+    
+    <svg width="0" height="0" class="absolute" aria-hidden="true"><defs><g id="bx-mark"><path fill="#1776bd" d="m122.73,24.86c.81.75,1.99.66,2.75-.15.71-.76.68-1.94-.06-2.71l-7.71-7.8,7.69-7.68c.8-.81.81-2,.02-2.81-.74-.76-1.97-.79-2.76-.02l-10.41,10.39c-.18.18-.06.25.05.37l10.44,10.41Z"/><path fill="#3e52a3" d="m122.34,3.26c.75-.81.66-1.99-.15-2.75-.76-.71-1.94-.68-2.71.06l-7.8,7.71-7.68-7.69c-.81-.8-2-.81-2.81-.02-.76.74-.79,1.97-.02,2.76l10.39,10.41c.18.18.25.06.37-.05l10.41-10.44Z"/><path fill="#1776bd" d="m100.74,3.65c-.81-.75-1.99-.66-2.75.15-.71.76-.68,1.94.06,2.71l7.71,7.8-7.69,7.68c-.8.81-.81,2-.02,2.81.74.76,1.97.79,2.76.02l10.41-10.39c.18-.18.06-.25-.05-.37l-10.44-10.41Z"/><path fill="#f1e902" d="m101.13,25.25c-.75.81-.66,1.99.15,2.75.76.71,1.94.68,2.71-.06l7.8-7.71,7.68,7.69c.81.8,2,.81,2.81.02.76-.74.79-1.97.02-2.76l-10.39-10.41c-.18-.18-.25-.06-.37.05l-10.41,10.44Z"/></g></defs></svg>
+
+    <!-- HERO: client pilih apa dia nak buat, visual kanan tukar ikut servis -->
+    <section id="services" class="hero-bg pt-28 lg:-mt-24 lg:pt-[6.5rem] pb-20">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 gap-3 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:grid-rows-[auto_repeat(5,auto)_1fr]">
+        <div class="lg:col-start-1 lg:row-start-1 pb-3">
+          <p class="inline-flex items-center gap-2 rounded-full border border-[#00AADB]/30 bg-white px-4 py-1.5 text-sm font-bold text-[#016a8c]"><span class="h-2 w-2 rounded-full bg-[#00AADB]" aria-hidden="true"></span>MDEC-accredited Peppol access point</p>
+          <h1 class="mt-4 text-4xl sm:text-5xl font-black tracking-tight leading-[1.08] text-slate-900">e-Invoicing <span class="bg-gradient-to-r from-[#3e52a3] to-[#0093c4] bg-clip-text text-transparent">Made Simple</span> for Malaysian Businesses</h1>
+          <p class="mt-4 text-lg text-slate-600">We connect your ERP, POS or accounting system to LHDN MyInvois. <strong class="text-slate-900">What do you need to do?</strong></p>
+        </div>
+        <button type="button" id="need-send" data-pick="need" aria-controls="panel-send" aria-expanded="true" class="pick lg:col-start-1 lg:row-start-2 flex items-center gap-4 rounded-2xl border-2 px-4 py-3 text-left">
+          <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-700"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg></span>
+          <span class="font-bold text-slate-900 sm:text-lg leading-snug">Send e-invoices to LHDN</span>
+          <svg class="chev ml-auto h-5 w-5 shrink-0 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div id="panel-send" data-panel="need" role="region" aria-labelledby="need-send" class="panel lg:col-start-2 lg:row-start-1 lg:row-span-6 lg:ml-8 overflow-hidden rounded-3xl text-white shadow-2xl shadow-[#00AADB]/20">
+          <div class="stage grid min-h-[17.5rem] lg:h-[21rem] place-items-center p-6">
+            <div class="mock w-full max-w-sm rounded-2xl bg-white p-5 text-sm shadow-2xl" style="--d:0ms"><div class="flex items-start justify-between"><div><p class="font-bold text-slate-900">Invoice INV-0142</p><p class="text-slate-600">Example Sdn Bhd</p></div><p class="text-lg font-extrabold text-slate-900">RM 4,860.00</p></div>
+              <ul class="mt-4 space-y-3 border-t border-slate-200 pt-4"><li class="mock flex items-center gap-3" style="--d:350ms"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-emerald-500 text-[#0b1329]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><span class="font-semibold text-slate-900">Created</span><span class="ml-auto text-slate-600">Your ERP</span></li><li class="mock flex items-center gap-3" style="--d:750ms"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-emerald-500 text-[#0b1329]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><span class="font-semibold text-slate-900">Checked</span><span class="ml-auto text-slate-600">BeaconX</span></li><li class="mock flex items-center gap-3" style="--d:1150ms"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-emerald-500 text-[#0b1329]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><span class="font-semibold text-slate-900">Validated</span><span class="ml-auto text-slate-600">LHDN</span></li></ul></div>
+          </div>
+          <div class="p-6 sm:p-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">E-Invoicing</h2>
+            <p class="mt-2 text-slate-200 sm:text-lg">Your invoices go to LHDN for validation straight from the system you use today.</p>
+            <ul class="mt-5 space-y-2.5 text-slate-100">
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Data is checked before it is sent</li>
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Exchange documents over the Peppol network</li>
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Approve, cancel or reject in one place</li>
+            </ul>
+            <a href="contact.html?need=send" class="mt-7 inline-block rounded-xl bg-[#F1E902] px-6 py-3.5 font-bold text-[#0b1329] transition hover:bg-white">Ask us about this</a>
+          </div>
+        </div>
+        <button type="button" id="need-supplier" data-pick="need" aria-controls="panel-supplier" aria-expanded="false" class="pick lg:col-start-1 lg:row-start-3 flex items-center gap-4 rounded-2xl border-2 px-4 py-3 text-left">
+          <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-indigo-100 text-indigo-700"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h5l1.5 3h5L16 13h5M5 5h14l2 8v6H3v-6z"/></svg></span>
+          <span class="font-bold text-slate-900 sm:text-lg leading-snug">Receive supplier <span class="whitespace-nowrap">e-invoices</span></span>
+          <svg class="chev ml-auto h-5 w-5 shrink-0 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div id="panel-supplier" data-panel="need" role="region" aria-labelledby="need-supplier" class="hidden panel lg:col-start-2 lg:row-start-1 lg:row-span-6 lg:ml-8 overflow-hidden rounded-3xl text-white shadow-2xl shadow-[#00AADB]/20">
+          <div class="stage grid min-h-[17.5rem] lg:h-[21rem] place-items-center p-6">
+            <ul class="w-full max-w-sm space-y-3 text-sm"><li class="mock flex items-center gap-3 rounded-xl bg-white px-4 py-3 shadow-xl" style="--d:0ms"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-indigo-100 text-indigo-700"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></span><span class="min-w-0"><span class="block font-bold text-slate-900">Packaging supplier</span><span class="text-slate-600">RM 1,250.00</span></span><span class="ml-auto rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-bold text-emerald-800">In your ERP</span></li><li class="mock flex items-center gap-3 rounded-xl bg-white px-4 py-3 shadow-xl" style="--d:300ms"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-indigo-100 text-indigo-700"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></span><span class="min-w-0"><span class="block font-bold text-slate-900">Transport supplier</span><span class="text-slate-600">RM 830.00</span></span><span class="ml-auto rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-bold text-emerald-800">In your ERP</span></li><li class="mock flex items-center gap-3 rounded-xl bg-white px-4 py-3 shadow-xl" style="--d:600ms"><span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-indigo-100 text-indigo-700"><svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></span><span class="min-w-0"><span class="block font-bold text-slate-900">Office rental</span><span class="text-slate-600">RM 6,000.00</span></span><span class="ml-auto rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-bold text-emerald-800">In your ERP</span></li></ul>
+          </div>
+          <div class="p-6 sm:p-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">AP Automation</h2>
+            <p class="mt-2 text-slate-200 sm:text-lg">We collect your suppliers’ e-invoices from LHDN and bring them into your accounting system.</p>
+            <ul class="mt-5 space-y-2.5 text-slate-100">
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Synced straight into your ERP</li>
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Fewer manual keying errors</li>
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>No waiting for month-end processing</li>
+            </ul>
+            <a href="contact.html?need=supplier" class="mt-7 inline-block rounded-xl bg-[#F1E902] px-6 py-3.5 font-bold text-[#0b1329] transition hover:bg-white">Ask us about this</a>
+          </div>
+        </div>
+        <button type="button" id="need-b2c" data-pick="need" aria-controls="panel-b2c" aria-expanded="false" class="pick lg:col-start-1 lg:row-start-4 flex items-center gap-4 rounded-2xl border-2 px-4 py-3 text-left">
+          <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-amber-100 text-amber-800"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></span>
+          <span class="font-bold text-slate-900 sm:text-lg leading-snug">Let customers claim from a receipt</span>
+          <svg class="chev ml-auto h-5 w-5 shrink-0 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div id="panel-b2c" data-panel="need" role="region" aria-labelledby="need-b2c" class="hidden panel lg:col-start-2 lg:row-start-1 lg:row-span-6 lg:ml-8 overflow-hidden rounded-3xl text-white shadow-2xl shadow-[#00AADB]/20">
+          <div class="stage grid min-h-[17.5rem] lg:h-[21rem] place-items-center p-6">
+            <div class="flex w-full max-w-md items-center justify-center gap-1 sm:gap-4 text-sm">
+              <div class="mock w-28 sm:w-40 shrink-0 bg-white p-3 sm:p-4 text-slate-700 shadow-2xl rounded-t-lg receipt" style="--d:0ms"><p class="text-center font-bold text-slate-900">RECEIPT</p><p class="mt-3 flex justify-between"><span>Item 1</span><span>25.00</span></p><p class="flex justify-between"><span>Item 2</span><span>40.00</span></p><p class="mt-2 flex justify-between border-t border-dashed border-slate-400 pt-2 font-bold text-slate-900"><span>Total</span><span>65.00</span></p></div>
+              <div class="mock text-[#36d5fa]" style="--d:400ms"><svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></div>
+              <div class="mock w-32 sm:w-44 rounded-2xl border-4 border-slate-700 bg-white p-3 sm:p-4 text-center shadow-2xl" style="--d:700ms"><span class="mx-auto grid h-10 w-10 place-items-center rounded-full bg-emerald-500 text-[#0b1329]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><p class="mt-3 font-bold text-slate-900">E-invoice ready</p><p class="mt-1 text-slate-600">Claimed from phone</p></div>
+            </div>
+          </div>
+          <div class="p-6 sm:p-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">B2C Self Serve Portal</h2>
+            <p class="mt-2 text-slate-200 sm:text-lg">Customers request their own e-invoice online. Receipts nobody claims are consolidated for you.</p>
+            <ul class="mt-5 space-y-2.5 text-slate-100">
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Claimed and unclaimed receipts split automatically</li>
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Portal in your own branding</li>
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Customer details checked against validation rules</li>
+            </ul>
+            <a href="contact.html?need=b2c" class="mt-7 inline-block rounded-xl bg-[#F1E902] px-6 py-3.5 font-bold text-[#0b1329] transition hover:bg-white">Ask us about this</a>
+          </div>
+        </div>
+        <button type="button" id="need-approve" data-pick="need" aria-controls="panel-approve" aria-expanded="false" class="pick lg:col-start-1 lg:row-start-5 flex items-center gap-4 rounded-2xl border-2 px-4 py-3 text-left">
+          <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-emerald-100 text-emerald-800"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span>
+          <span class="font-bold text-slate-900 sm:text-lg leading-snug">Approve invoices before they go out</span>
+          <svg class="chev ml-auto h-5 w-5 shrink-0 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div id="panel-approve" data-panel="need" role="region" aria-labelledby="need-approve" class="hidden panel lg:col-start-2 lg:row-start-1 lg:row-span-6 lg:ml-8 overflow-hidden rounded-3xl text-white shadow-2xl shadow-[#00AADB]/20">
+          <div class="stage grid min-h-[17.5rem] lg:h-[21rem] place-items-center p-6">
+            <div class="mock w-full max-w-sm rounded-2xl bg-white p-5 text-sm shadow-2xl" style="--d:0ms"><p class="font-bold text-slate-900">Approval for INV-0142</p>
+              <ul class="mt-4 space-y-3 border-t border-slate-200 pt-4"><li class="mock flex items-center gap-3" style="--d:300ms"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-emerald-500 text-[#0b1329]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><span class="font-semibold text-slate-900">Prepared</span><span class="ml-auto text-slate-600">Accounts</span></li><li class="mock flex items-center gap-3" style="--d:700ms"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-emerald-500 text-[#0b1329]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><span class="font-semibold text-slate-900">Reviewed</span><span class="ml-auto text-slate-600">Finance manager</span></li><li class="mock flex items-center gap-3" style="--d:1100ms"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-emerald-500 text-[#0b1329]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><span class="font-semibold text-slate-900">Approved</span><span class="ml-auto text-slate-600">Director</span></li></ul>
+              <p class="mock mt-4 rounded-lg bg-emerald-100 px-3 py-2 text-center font-bold text-emerald-800" style="--d:1500ms">E-invoice issued</p></div>
+          </div>
+          <div class="p-6 sm:p-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Validate E-Invoice</h2>
+            <p class="mt-2 text-slate-200 sm:text-lg">Keep your own approval process. The e-invoice is issued once your team has signed it off.</p>
+            <ul class="mt-5 space-y-2.5 text-slate-100">
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Several levels of approval</li>
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Validate more than 72 hours after the invoice date</li>
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Create and issue e-invoices easily</li>
+            </ul>
+            <a href="contact.html?need=approve" class="mt-7 inline-block rounded-xl bg-[#F1E902] px-6 py-3.5 font-bold text-[#0b1329] transition hover:bg-white">Ask us about this</a>
+          </div>
+        </div>
+        <button type="button" id="need-connect" data-pick="need" aria-controls="panel-connect" aria-expanded="false" class="pick lg:col-start-1 lg:row-start-6 flex items-center gap-4 rounded-2xl border-2 px-4 py-3 text-left">
+          <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-violet-100 text-violet-700"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v6H4zM14 14h6v6h-6zM14 4h6v6h-6zM7 10v7h7"/></svg></span>
+          <span class="font-bold text-slate-900 sm:text-lg leading-snug">Connect several systems or companies</span>
+          <svg class="chev ml-auto h-5 w-5 shrink-0 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div id="panel-connect" data-panel="need" role="region" aria-labelledby="need-connect" class="hidden panel lg:col-start-2 lg:row-start-1 lg:row-span-6 lg:ml-8 overflow-hidden rounded-3xl text-white shadow-2xl shadow-[#00AADB]/20">
+          <div class="stage grid min-h-[17.5rem] lg:h-[21rem] place-items-center p-6">
+            <svg class="w-full max-w-md" viewBox="0 0 400 240" role="img" aria-label="ERP, POS, kiosk and a second company all connected to BeaconX"><path class="flow" d="M70 45 L200 120" stroke="#36d5fa" stroke-width="3" fill="none"/><path class="flow" d="M330 45 L200 120" stroke="#36d5fa" stroke-width="3" fill="none"/><path class="flow" d="M70 195 L200 120" stroke="#36d5fa" stroke-width="3" fill="none"/><path class="flow" d="M330 195 L200 120" stroke="#36d5fa" stroke-width="3" fill="none"/><circle cx="200" cy="120" r="44" fill="#fff"/><svg x="174" y="94" width="52" height="52" viewBox="97 0 29 29"><use href="#bx-mark"/></svg><rect x="12" y="21" width="116" height="48" rx="12" fill="#fff"/><text x="70" y="51" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">ERP</text><rect x="272" y="21" width="116" height="48" rx="12" fill="#fff"/><text x="330" y="51" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">POS</text><rect x="12" y="171" width="116" height="48" rx="12" fill="#fff"/><text x="70" y="201" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Kiosk</text><rect x="272" y="171" width="116" height="48" rx="12" fill="#fff"/><text x="330" y="201" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">Company B</text></svg>
+          </div>
+          <div class="p-6 sm:p-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Middleware Custom Integration</h2>
+            <p class="mt-2 text-slate-200 sm:text-lg">One connection covers every system and every company in your group.</p>
+            <ul class="mt-5 space-y-2.5 text-slate-100">
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Set up around your ERP, POS and accounting</li>
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>All companies in a single window</li>
+              <li class="flex gap-3"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#00AADB]/20 text-[#36d5fa]"><svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>Permissions by role and alerts to the right person</li>
+            </ul>
+            <a href="contact.html?need=connect" class="mt-7 inline-block rounded-xl bg-[#F1E902] px-6 py-3.5 font-bold text-[#0b1329] transition hover:bg-white">Ask us about this</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENTS -->
+    <section class="bg-white py-20 border-y border-slate-100">
+      <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 text-center px-6 mb-12">Trusted by Industry Leaders</h2>
+      <div class="space-y-10">
+        <div class="marquee ">
+          <div class="marquee-track">
+            <div class="marquee-set">
+              <img class="h-12 object-contain" src="./images/clients/cc.jpg" alt="Cycle & Carriage" />
+              <img class="h-12 object-contain" src="./images/clients/mercedes.png" alt="Mercedes-Benz" />
+              <img class="h-12 object-contain" src="./images/clients/boost.png" alt="Boost Juice" />
+              <img class="h-12 object-contain" src="./images/clients/city.jpeg" alt="City Chain" />
+              <img class="h-12 object-contain" src="./images/clients/optical.png" alt="Optical 88" />
+              <img class="h-12 object-contain" src="./images/clients/ijn1.jpg" alt="IJN" />
+              <img class="h-12 object-contain" src="./images/clients/ijn2.png" alt="Institut Jantung Negara" />
+              <img class="h-12 object-contain" src="./images/clients/swisslog.jpg" alt="Swisslog" />
+              <img class="h-12 object-contain" src="./images/clients/sgbsmit.png" alt="SGB SMIT" />
+              <img class="h-12 object-contain" src="./images/clients/zon.png" alt="The Zon" />
+              <img class="h-12 object-contain" src="./images/clients/mudah.png" alt="Mudah" />
+              <img class="h-12 object-contain" src="./images/clients/lapasar.png" alt="Lapasar" />
+              <img class="h-12 object-contain" src="./images/clients/popular.png" alt="Popular" />
+            </div>
+            <div class="marquee-set" aria-hidden="true">
+              <img class="h-12 object-contain" src="./images/clients/cc.jpg" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/mercedes.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/boost.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/city.jpeg" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/optical.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/ijn1.jpg" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/ijn2.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/swisslog.jpg" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/sgbsmit.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/zon.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/mudah.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/lapasar.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/popular.png" alt="" />
+            </div>
+          </div>
+        </div>
+        <div class="marquee marquee-rev">
+          <div class="marquee-track">
+            <div class="marquee-set">
+              <img class="h-12 object-contain" src="./images/clients/dongwha.jpeg" alt="Dongwha Malaysia" />
+              <img class="h-12 object-contain" src="./images/clients/shiseido.png" alt="Shiseido" />
+              <img class="h-12 object-contain" src="./images/clients/eternal.png" alt="Eternal" />
+              <img class="h-12 object-contain" src="./images/clients/frenchken.png" alt="Frencken Group" />
+              <img class="h-12 object-contain" src="./images/clients/fmglobal.png" alt="FM Global Logistics" />
+              <img class="h-12 object-contain" src="./images/clients/sanmina.png" alt="Sanmina" />
+              <img class="h-12 object-contain" src="./images/clients/poscomkpc.webp" alt="Posco MKPC" />
+              <img class="h-12 object-contain" src="./images/clients/jos.png" alt="JOS" />
+              <img class="h-12 object-contain" src="./images/clients/camelpower.png" alt="Camel Power" />
+              <img class="h-12 object-contain" src="./images/clients/safran.webp" alt="Safran" />
+              <img class="h-12 object-contain" src="./images/clients/smg.jpg" alt="Star Media Group" />
+              <img class="h-12 object-contain" src="./images/clients/noventiq.png" alt="Noventiq" />
+            </div>
+            <div class="marquee-set" aria-hidden="true">
+              <img class="h-12 object-contain" src="./images/clients/dongwha.jpeg" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/shiseido.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/eternal.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/frenchken.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/fmglobal.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/sanmina.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/poscomkpc.webp" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/jos.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/camelpower.png" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/safran.webp" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/smg.jpg" alt="" />
+              <img class="h-12 object-contain" src="./images/clients/noventiq.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="dark-bg py-24 text-white">
+      <div class="max-w-7xl mx-auto px-6 reveal-on-scroll">
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-center">How BeaconX Works</h2>
+        <p class="mt-4 text-center text-lg text-slate-300">From your system to LHDN, and back again.</p>
+        <video id="promo" class="mx-auto mt-12 aspect-video w-full max-w-4xl rounded-3xl bg-[#0b1329] shadow-2xl shadow-[#00AADB]/20 ring-1 ring-white/15" controls playsinline preload="none" width="1280" height="720" poster="./videos/beaconx-promo.jpg" aria-label="BeaconX promo video, 38 seconds">
+          <source src="./videos/beaconx-promo.mp4" type="video/mp4">
+        </video>
+        <ol class="steps relative mt-14 grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <li class="relative rounded-3xl border border-slate-700 bg-slate-800/60 p-8">
+            <div class="flex items-center justify-between"><span class="grid h-14 w-14 place-items-center rounded-2xl bg-[#00AADB] text-[#0b1329]"><svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></span><span class="text-5xl font-black text-slate-500" aria-hidden="true">1</span></div>
+            <h3 class="mt-6 text-xl font-bold">Your system creates the invoice</h3>
+            <p class="mt-2 text-slate-300">Your team works as usual. BeaconX picks it up through API, SFTP or IDoc.</p>
+          </li>
+          <li class="relative rounded-3xl border border-slate-700 bg-slate-800/60 p-8">
+            <div class="flex items-center justify-between"><span class="grid h-14 w-14 place-items-center rounded-2xl bg-[#00AADB] text-[#0b1329]"><svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><span class="text-5xl font-black text-slate-500" aria-hidden="true">2</span></div>
+            <h3 class="mt-6 text-xl font-bold">BeaconX checks and sends it</h3>
+            <p class="mt-2 text-slate-300">We check the data against LHDN rules, then submit it to MyInvois.</p>
+          </li>
+          <li class="relative rounded-3xl border border-slate-700 bg-slate-800/60 p-8">
+            <div class="flex items-center justify-between"><span class="grid h-14 w-14 place-items-center rounded-2xl bg-[#00AADB] text-[#0b1329]"><svg class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11A8 8 0 0 0 6 6L4 8M4 4v4h4M4 13a8 8 0 0 0 14 5l2-2M20 20v-4h-4"/></svg></span><span class="text-5xl font-black text-slate-500" aria-hidden="true">3</span></div>
+            <h3 class="mt-6 text-xl font-bold">The result comes back</h3>
+            <p class="mt-2 text-slate-300">The LHDN status returns to your system, and your buyer gets the validated e-invoice.</p>
+          </li>
+        </ol>
+        <p class="mt-12 text-center text-slate-300">Already on Peppol-ready software? It connects straight to our Peppol access point. <a href="sandbox.html" class="font-semibold text-[#36d5fa] underline underline-offset-4 hover:text-white">See the free sandbox</a></p>
+      </div>
+    </section>
+
+    <!-- ERP, DEPLOYMENT, CERTIFICATION -->
+    <section class="hero-bg py-24">
+      <div class="max-w-7xl mx-auto px-6 reveal-on-scroll">
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 text-center">Works with the system you already have</h2>
+        <p class="mt-4 text-lg text-slate-600 text-center">We also connect other accounting software, POS and in-house systems.</p>
+        <ul class="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+          <li class="rounded-2xl border border-slate-200 bg-white px-4 py-5 text-center font-extrabold text-slate-900 transition hover:-translate-y-1 hover:border-[#00AADB] hover:shadow-lg">SAP <span class="text-[#017ca3]">S/4HANA</span></li>
+          <li class="rounded-2xl border border-slate-200 bg-white px-4 py-5 text-center font-extrabold text-slate-900 transition hover:-translate-y-1 hover:border-[#00AADB] hover:shadow-lg">SAP <span class="text-slate-600">ECC</span></li>
+          <li class="rounded-2xl border border-slate-200 bg-white px-4 py-5 text-center font-extrabold text-slate-900 transition hover:-translate-y-1 hover:border-[#00AADB] hover:shadow-lg">SAP <span class="text-slate-600">Business One</span></li>
+          <li class="rounded-2xl border border-slate-200 bg-white px-4 py-5 text-center font-extrabold text-slate-900 transition hover:-translate-y-1 hover:border-[#00AADB] hover:shadow-lg">Oracle <span class="text-amber-700">NetSuite</span></li>
+          <li class="rounded-2xl border border-slate-200 bg-white px-4 py-5 text-center font-extrabold text-slate-900 transition hover:-translate-y-1 hover:border-[#00AADB] hover:shadow-lg">Oracle <span class="text-slate-600">JD Edwards</span></li>
+          <li class="rounded-2xl border border-slate-200 bg-white px-4 py-5 text-center font-extrabold text-slate-900 transition hover:-translate-y-1 hover:border-[#00AADB] hover:shadow-lg">Dynamics <span class="text-indigo-600">365</span></li>
+        </ul>
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="rounded-3xl border border-slate-200 bg-white p-8">
+            <h3 class="text-lg font-bold text-slate-900">On your server or in the cloud</h3>
+            <div class="mt-6 flex flex-wrap items-center gap-8">
+              <img src="./images/server.png" alt="On-premise server" class="h-16 w-auto object-contain">
+              <img src="./images/aws.png" alt="AWS" class="h-12 w-auto object-contain">
+              <img src="./images/gcp.png" alt="Google Cloud" class="h-12 w-auto object-contain">
+              <img src="./images/azure.png" alt="Microsoft Azure" class="h-9 w-auto object-contain">
+            </div>
+          </div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-8">
+            <h3 class="text-lg font-bold text-slate-900">Official Certification</h3>
+            <div class="mt-6 flex flex-wrap items-center gap-8">
+              <img src="./images/peppol.png" alt="Peppol" class="h-10 w-auto object-contain">
+              <img src="./images/mdec.png" alt="MDEC" class="h-9 w-auto object-contain">
+              <img src="./images/lhdn.png" alt="LHDN" class="h-16 w-auto object-contain">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="bg-white py-24">
+      <div class="max-w-7xl mx-auto px-6 reveal-on-scroll">
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 text-center">Connect once. Comply forever.</h2>
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="relative min-h-[20rem] overflow-hidden rounded-3xl md:col-span-2 lg:col-span-1 lg:row-span-2">
+            <img src="./images/cover1.jpg" loading="lazy" class="absolute inset-0 h-full w-full object-cover" alt="Kuala Lumpur skyline at dusk">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0b1329] via-[#0b1329]/40 to-transparent"></div>
+            <div class="absolute inset-x-0 bottom-0 p-7 text-white">
+              <h3 class="text-2xl font-extrabold">Your team is local</h3>
+              <p class="mt-1 text-slate-100">BeaconX is designed, built and supported in Malaysia.</p>
+            </div>
+          </div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#00AADB]/50 hover:shadow-xl">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-sky-100 text-sky-700"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></svg></span>
+            <h3 class="mt-5 text-xl font-bold text-slate-900">Little or no change to your ERP</h3>
+            <p class="mt-2 text-slate-600">Your team keeps working the way it does today.</p>
+          </div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#00AADB]/50 hover:shadow-xl">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-indigo-100 text-indigo-700"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z"/></svg></span>
+            <h3 class="mt-5 text-xl font-bold text-slate-900">One dashboard for the whole group</h3>
+            <p class="mt-2 text-slate-600">See every company and every system in one place.</p>
+          </div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#00AADB]/50 hover:shadow-xl">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-amber-100 text-amber-800"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11A8 8 0 0 0 6 6L4 8M4 4v4h4M4 13a8 8 0 0 0 14 5l2-2M20 20v-4h-4"/></svg></span>
+            <h3 class="mt-5 text-xl font-bold text-slate-900">LHDN updates included</h3>
+            <p class="mt-2 text-slate-600">When the rules change, we update BeaconX at no extra cost.</p>
+          </div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#00AADB]/50 hover:shadow-xl">
+            <span class="grid h-12 w-12 place-items-center rounded-xl bg-emerald-100 text-emerald-800"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg></span>
+            <h3 class="mt-5 text-xl font-bold text-slate-900">Checks, reports and records</h3>
+            <p class="mt-2 text-slate-600">Automatic validation, reconciliation and reports, with records kept for 7 years.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIAPA WAJIB: update tarikh di sini kalau LHDN ubah -->
+    <section id="deadline" class="hero-bg py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl">
+          <div class="p-8 sm:p-12">
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">Do I need <span class="whitespace-nowrap">e-invoicing?</span></h2>
+            <p class="mt-3 text-lg text-slate-600">Choose your company’s yearly turnover.</p>
+            <div class="mt-6 flex flex-wrap gap-3">
+          <button type="button" id="band-b1" data-pick="band" aria-controls="ans-b1" aria-expanded="false" class="band min-h-[48px] px-5 py-2.5 rounded-xl border-2 border-slate-400 font-bold">Below RM3 million</button>
+          <button type="button" id="band-b2" data-pick="band" aria-controls="ans-b2" aria-expanded="false" class="band min-h-[48px] px-5 py-2.5 rounded-xl border-2 border-slate-400 font-bold">RM3 to 5 million</button>
+          <button type="button" id="band-b3" data-pick="band" aria-controls="ans-b3" aria-expanded="true" class="band min-h-[48px] px-5 py-2.5 rounded-xl border-2 border-slate-400 font-bold">RM5 to 25 million</button>
+          <button type="button" id="band-b4" data-pick="band" aria-controls="ans-b4" aria-expanded="false" class="band min-h-[48px] px-5 py-2.5 rounded-xl border-2 border-slate-400 font-bold">RM25 to 100 million</button>
+          <button type="button" id="band-b5" data-pick="band" aria-controls="ans-b5" aria-expanded="false" class="band min-h-[48px] px-5 py-2.5 rounded-xl border-2 border-slate-400 font-bold">Above RM100 million</button>
+            </div>
+          </div>
+          <div class="dark-bg flex flex-col justify-center p-8 sm:p-12 text-white lg:min-h-[22rem]">
+            <div aria-live="polite">
+          <div id="ans-b1" data-panel="band" class="hidden">
+            <p class="text-3xl sm:text-4xl font-extrabold">You are exempt for now.</p>
+            <p class="mt-2 text-lg text-slate-200">The exemption took effect on 1 September 2026 and has conditions. Ask us if you expect to grow past RM3 million.</p>
+          </div>
+          <div id="ans-b2" data-panel="band" class="hidden">
+            <p class="text-3xl sm:text-4xl font-extrabold">Yes, since 1 January 2026.</p>
+            <p class="mt-2 text-lg text-slate-200">If you started operating between 2023 and 2025, your date is 1 July 2026. The relaxation period runs until 31 December 2027.</p>
+          </div>
+          <div id="ans-b3" data-panel="band" class="">
+            <p class="text-3xl sm:text-4xl font-extrabold">Yes, since 1 July 2025.</p>
+            <p class="mt-2 text-lg text-slate-200">Not issuing e-invoices yet? Talk to us now.</p>
+          </div>
+          <div id="ans-b4" data-panel="band" class="hidden">
+            <p class="text-3xl sm:text-4xl font-extrabold">Yes, since 1 January 2025.</p>
+            <p class="mt-2 text-lg text-slate-200">Not issuing e-invoices yet? Talk to us now.</p>
+          </div>
+          <div id="ans-b5" data-panel="band" class="hidden">
+            <p class="text-3xl sm:text-4xl font-extrabold">Yes, since 1 August 2024.</p>
+            <p class="mt-2 text-lg text-slate-200">Not issuing e-invoices yet? Talk to us now.</p>
+          </div>
+            </div>
+            <p class="mt-8 text-sm text-slate-300">Source: <a class="underline hover:text-white" href="https://www.hasil.gov.my/en/e-invois/pelaksanaan-e-invois-di-malaysia/garis-masa-pelaksanaan-e-invois/">LHDN implementation timeline</a>, updated 30 August 2026.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-white px-6 py-24">
+      <div class="cta-bg relative mx-auto max-w-7xl overflow-hidden rounded-3xl px-8 py-16 sm:px-16 text-white">
+        <div class="absolute right-16 top-1/2 hidden -translate-y-1/2 rounded-full bg-white p-12 lg:block"><svg class="h-40 w-40" viewBox="97 0 29 29" aria-hidden="true"><use href="#bx-mark"/></svg></div>
+        <div class="relative max-w-xl">
+          <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight">Ready to be <span class="whitespace-nowrap">E-Invoicing</span> Compliant?</h2>
+          <p class="mt-4 text-lg text-slate-100">Tell us which system you use. The first consultation is free.</p>
+          <a href="contact.html" class="mt-8 inline-block rounded-xl bg-[#F1E902] px-8 py-4 font-bold text-[#0b1329] transition hover:bg-white">Start Free Consultation</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  
+  <div id="footer-container"></div>
+  
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // 1. Ambil Komponen Navbar Dinamik
+      fetch('navbar.html')
+      .then(r => r.text())
+      .then(data => {
+        document.getElementById('navbar-container').innerHTML = data;
+        
+        // Logik Penukaran Warna Menu Aktif
+        const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+        document.querySelectorAll('#navbar-container a').forEach(link => {
+          if (link.getAttribute('href') === currentPath) link.classList.add('text-[#00AADB]');
+        });
+
+        // 🔥 LOGIK INSTANT FIX: Aktifkan semula fungsi burger icon selepas fetch selesai
+        initBurgerMenu();
+      })
+      .catch(error => console.error('Ralat memuatkan navbar:', error));
+      
+      // 2. Ambil Komponen Footer Dinamik
+      fetch('footer.html')
+      .then(r => r.text())
+      .then(data => document.getElementById('footer-container').innerHTML = data)
+      .catch(error => console.error('Ralat memuatkan footer:', error));
+      
+      // Fungsi untuk Menguruskan Klik Burger Menu Mobile
+      function initBurgerMenu() {
+        const burgerBtn = document.getElementById('burger-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (burgerBtn && mobileMenu) {
+          burgerBtn.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+            
+            // Animasi garisan berubah jadi X (Pangkah)
+            const spans = burgerBtn.querySelectorAll('span');
+            spans[0].classList.toggle('rotate-45');
+            spans[0].classList.toggle('translate-y-[9px]');
+            spans[1].classList.toggle('opacity-0');
+            spans[2].classList.toggle('-rotate-45');
+            spans[2].classList.toggle('-translate-y-[9px]');
+          });
+        }
+      }
+
+      // Pilihan servis (hero) dan turnover: tunjuk satu panel untuk setiap group
+      document.querySelectorAll('[data-pick]').forEach(btn => btn.addEventListener('click', () => {
+        const group = btn.dataset.pick;
+        document.querySelectorAll('[data-pick="' + group + '"]').forEach(b => b.setAttribute('aria-expanded', b === btn));
+        document.querySelectorAll('[data-panel="' + group + '"]').forEach(p => p.classList.toggle('hidden', p.id !== btn.getAttribute('aria-controls')));
+        // Phone: panel atas tertutup, jadi pastikan pilihan masih nampak
+        if (btn.getBoundingClientRect().top < 80) window.scrollBy(0, btn.getBoundingClientRect().top - 90);
+      }));
+
+      // Phone: tutup panel pertama supaya kelima-lima servis nampak dulu
+      if (window.innerWidth < 1024) {
+        document.getElementById('need-send').setAttribute('aria-expanded', 'false');
+        document.getElementById('panel-send').classList.add('hidden');
+      }
+
+      // 3. Sistem Animasi Scroll Reveal
+      const revealElements = document.querySelectorAll(".reveal-on-scroll");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0 });
+      revealElements.forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>

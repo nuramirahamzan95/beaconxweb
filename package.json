@@ -6,6 +6,7 @@
   "scripts": {
     "tailwind": "tailwindcss -i ./input.css -o ./output.css --watch",
     "server": "live-server --port=5500 --entry-file=index.html",
+    "build:v2": "tailwindcss -i ./v2/input.css -o ./v2/output.css --content \"./v2/*.html\" --minify",
     "dev": "concurrently \"npm run tailwind\" \"npm run server\""
   },
   "devDependencies": {
